@@ -1,0 +1,159 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - heading "YOUR CART (0)" [level=2] [ref=e5]
+      - button [ref=e6]:
+        - img [ref=e7]
+    - generic [ref=e10]:
+      - img [ref=e12]
+      - paragraph [ref=e14]: Your cart is empty
+  - generic [ref=e16]:
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - navigation [ref=e19]:
+          - generic [ref=e20]:
+            - img [ref=e22]
+            - generic [ref=e25]:
+              - generic [ref=e26]: SLAM
+              - generic [ref=e27]: DUNK
+          - generic [ref=e28]:
+            - button "Products" [ref=e29]
+            - button "Customize" [ref=e30]
+            - button "Contacts" [ref=e31]
+          - generic [ref=e32]:
+            - button [ref=e33]:
+              - img [ref=e34]
+            - button "0" [ref=e36]:
+              - generic: "0"
+              - img [ref=e38]
+        - generic:
+          - generic:
+            - generic:
+              - heading "S P A I N G" [level=1]:
+                - generic
+                - generic
+            - generic:
+              - heading "SLAM" [level=1]
+        - generic:
+          - generic [ref=e43] [cursor=pointer]:
+            - text: Promotion
+            - text: video
+          - generic:
+            - generic: 90/10
+          - generic:
+            - generic [ref=e44]:
+              - generic [ref=e45]: $34.99
+              - generic [ref=e46]:
+                - text: "Size:"
+                - generic [ref=e47]: 29.5"
+                - text: Official
+            - button "Add to cart" [ref=e50]: Add to cart
+            - generic [ref=e54]:
+              - button "Previous" [ref=e55]:
+                - img [ref=e57]
+              - button "Next" [ref=e59]:
+                - img [ref=e61]
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - generic [ref=e65]:
+            - generic [ref=e66]: PERFORMANCE METRICS
+            - heading "ELITE CONTROL" [level=2] [ref=e68]:
+              - text: ELITE
+              - text: CONTROL
+          - generic [ref=e69]:
+            - generic [ref=e70]:
+              - generic [ref=e71]: 100%
+              - generic [ref=e72]: Microfiber Composite
+              - paragraph [ref=e73]: Exclusive coating material providing superior grip management in all weather conditions.
+            - generic [ref=e74]:
+              - generic [ref=e75]: 0.5mm
+              - generic [ref=e76]: Pebble Depth
+              - paragraph [ref=e77]: Optimized surface texture for precision handling and rotational feedback.
+        - generic [ref=e78]:
+          - generic [ref=e79]:
+            - generic [ref=e80]: WEIGHT BALANCE
+            - generic [ref=e83]:
+              - generic [ref=e84]: 95%
+              - generic [ref=e85]: PERFECT
+          - generic [ref=e86]:
+            - generic [ref=e87]: BOUNCE CONSISTENCY
+            - generic [ref=e90]:
+              - generic [ref=e91]: 99%
+              - generic [ref=e92]: UNIFORM
+      - generic:
+        - generic:
+          - img
+        - generic [ref=e93]:
+          - generic [ref=e94]:
+            - generic [ref=e95]: AERODYNAMICS
+            - heading "PERFECT FLIGHT" [level=2] [ref=e96]:
+              - text: PERFECT
+              - text: FLIGHT
+          - generic [ref=e97]:
+            - generic [ref=e99]:
+              - generic [ref=e100]: "0.85"
+              - generic [ref=e101]: Drag Coefficient
+            - generic [ref=e105]:
+              - generic [ref=e106]: "28.5"
+              - generic [ref=e107]: Rotational Stability
+          - paragraph [ref=e111]: Symmetrically balanced weight distribution ensures true flight path and consistent rotation speed, critical for long-range precision.
+      - generic:
+        - generic:
+          - img
+        - generic:
+          - img
+        - generic:
+          - img
+        - img:
+          - generic:
+            - generic: MICRO-TEXTURE
+          - generic:
+            - generic: CHANNEL DEPTH
+          - generic: "AZIMUTH: 45.2°"
+          - generic: "ELEVATION: 12.8°"
+        - generic [ref=e113]:
+          - generic [ref=e114]: 1.2mm
+          - generic [ref=e115]: Pebble Height
+        - generic [ref=e117]:
+          - generic [ref=e118]: High-Tack
+          - generic [ref=e119]: Coating Spec
+      - generic:
+        - generic [ref=e121]:
+          - generic [ref=e122]: LIMITED EDITION
+          - heading "THE CHAMPION" [level=2] [ref=e123]
+        - generic:
+          - generic [ref=e125]:
+            - generic [ref=e126]: RANK 01
+            - heading "Elite Tier" [level=3] [ref=e127]
+            - paragraph [ref=e129]: Constructed for the highest level of competition.
+          - generic [ref=e131]:
+            - generic [ref=e132]: CERTIFIED
+            - heading "Gold Standard" [level=3] [ref=e133]
+            - paragraph [ref=e135]: Meets all regulation weight and size requirements.
+      - generic [ref=e136]:
+        - generic [ref=e137]:
+          - generic [ref=e138]: NEXT LEVEL PERFORMANCE
+          - heading "DEFY GRAVITY ." [level=3] [ref=e139]:
+            - generic [ref=e140]: DEFY
+            - generic [ref=e141]:
+              - text: GRAVITY
+              - generic [ref=e142]: .
+          - generic [ref=e143]:
+            - generic [ref=e144]:
+              - generic [ref=e145]: OFFICIAL STORE
+              - generic [ref=e147]: "|"
+              - generic [ref=e148]: GLOBAL SHIPPING
+            - generic [ref=e150]:
+              - link [ref=e151]:
+                - /url: "#"
+                - img [ref=e152]
+              - link [ref=e154]:
+                - /url: "#"
+                - img [ref=e155]
+              - link [ref=e157]:
+                - /url: "#"
+                - img [ref=e158]
+            - generic [ref=e161]: SECURE CHECKOUT
+          - button "Shop Collection" [ref=e162]
+        - paragraph [ref=e164]: © 2024 SLAM DUNK STORE. ENGINEERED FOR GREATNESS.
+    - generic: Ru

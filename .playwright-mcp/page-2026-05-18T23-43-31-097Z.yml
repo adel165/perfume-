@@ -1,0 +1,424 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - link "التخطي إلى المحتوى الرئيسي" [ref=e2] [cursor=pointer]
+      - link "مساعدة بشأن إمكانية الوصول" [ref=e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=ar
+      - link "تعليقات إمكانية الوصول" [ref=e4] [cursor=pointer]
+  - generic [ref=e9]:
+    - search [ref=e10]:
+      - generic [ref=e13]:
+        - link "الانتقال إلى صفحة Google الرئيسية" [ref=e14] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=ar&ictx=0&sa=X&ved=0ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0QpYkNCAw
+          - img "الانتقال إلى صفحة Google الرئيسية" [ref=e15]
+        - generic [ref=e20]:
+          - combobox "بحث" [ref=e23]: blocksmc blocksmc
+          - generic [ref=e24]:
+            - button "محو" [ref=e26] [cursor=pointer]:
+              - img [ref=e28]
+            - generic [ref=e31]:
+              - button "أدوات الإدخال" [ref=e32] [cursor=pointer]:
+                - img [ref=e34]
+              - button "البحث الصوتي" [ref=e36] [cursor=pointer]:
+                - img [ref=e37]
+              - button "بحث بالصور" [ref=e39] [cursor=pointer]:
+                - img [ref=e40]
+        - button "بحث" [ref=e42] [cursor=pointer]:
+          - img [ref=e45]
+    - generic [ref=e47]:
+      - button "الإعدادات" [ref=e49] [cursor=pointer]:
+        - img [ref=e52]
+      - button "مشاركة" [ref=e55] [cursor=pointer]:
+        - img [ref=e59]
+      - generic [ref=e61]:
+        - button "تطبيقات Google" [ref=e63] [cursor=pointer]:
+          - img [ref=e64]
+        - link "تسجيل الدخول" [ref=e68] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=ar&passive=true&continue=https://www.google.com/search%3Fq%3Dblocksmc%26sca_esv%3D5bbe9f5d2f922049%26source%3Dhp%26ei%3DH6QLauW6AeWE9u8Po9byqQw%26iflsig%3DAFdpzrgAAAAAaguyLxGBD1BgIqFvUcb02HuDBKN1V1kF%26ved%3D0ahUKEwilxqmIgsSUAxVlgv0HHSOrPMUQ4dUDCBk%26uact%3D5%26oq%3Dblocksmc%26gs_lp%3DEgdnd3Mtd2l6IghibG9ja3NtY0gUUABYAHAAeACQAQCYAQCgAQCqAQC4AQPIAQD4AQGYAgCgAgCYAwCSBwCgBwCyBwC4BwDCBwDIBwCACAE%26sclient%3Dgws-wiz%26sei%3DIKQLaoCNKZfp7_UPpP74wAk&ec=futura_srp_og_si_72236_p
+  - generic [ref=e70]:
+    - navigation [ref=e76]:
+      - generic [ref=e82]:
+        - list [ref=e83]:
+          - listitem [ref=e84]:
+            - link "وضع AI" [ref=e87] [cursor=pointer]:
+              - /url: /search?q=blocksmc&newwindow=1&sca_esv=5bbe9f5d2f922049&udm=50&source=hp&fbs=ADc_l-Yv6Qy5Jvf1hVNwkz2kTjdLHeWxHD8rULa0NRMhNeXS95gcbDjBrDMaXcxhc3CPgRyw8UaVhYKcSAwODGHqpy2PO5GUrhRGQS4rZZmhrHVa2aShbAL83VkJCQVm3RTtxYXjrD3tXLORo60dT_8YWCyKx3mN_fwUDnnvM6_tn7WRhLL_eGYfNy314ikLFUIJlASYSC3JAgo41vDpP9g5wtyEkLUD9qtU-snzknCWmw7nJ512kcTIdDIa9vOc741nO-26H2rNuZGVuIKf9gJZTZgM75scbA&aep=1&ntc=1&sa=X&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0Q2J8OegQIDxAD
+              - generic [ref=e90]: وضع AI
+          - listitem [ref=e91]:
+            - link "الكل" [disabled] [ref=e92]:
+              - generic [ref=e94]: الكل
+          - listitem [ref=e95]:
+            - link "صور" [ref=e96] [cursor=pointer]:
+              - /url: /search?newwindow=1&sca_esv=5bbe9f5d2f922049&udm=2&fbs=ADc_l-Yv6Qy5Jvf1hVNwkz2kTjdLHeWxHD8rULa0NRMhNeXS95gcbDjBrDMaXcxhc3CPgRyw8UaVhYKcSAwODGHqpy2PO5GUrhRGQS4rZZmhrHVa2aShbAL83VkJCQVm3RTtxYXjrD3tXLORo60dT_8YWCyKx3mN_fwUDnnvM6_tn7WRhLL_eGYfNy314ikLFUIJlASYSC3JAgo41vDpP9g5wtyEkLUD9qtU-snzknCWmw7nJ512kcTIdDIa9vOc741nO-26H2rNuZGVuIKf9gJZTZgM75scbA&q=blocksmc&sa=X&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0QtKgLegQIFRAB
+              - generic [ref=e98]: صور
+          - listitem [ref=e99]:
+            - link "فيديوهات" [ref=e100] [cursor=pointer]:
+              - /url: /search?newwindow=1&sca_esv=5bbe9f5d2f922049&udm=7&fbs=ADc_l-Yv6Qy5Jvf1hVNwkz2kTjdLHeWxHD8rULa0NRMhNeXS95gcbDjBrDMaXcxhc3CPgRyw8UaVhYKcSAwODGHqpy2PO5GUrhRGQS4rZZmhrHVa2aShbAL83VkJCQVm3RTtxYXjrD3tXLORo60dT_8YWCyKx3mN_fwUDnnvM6_tn7WRhLL_eGYfNy314ikLFUIJlASYSC3JAgo41vDpP9g5wtyEkLUD9qtU-snzknCWmw7nJ512kcTIdDIa9vOc741nO-26H2rNuZGVuIKf9gJZTZgM75scbA&q=blocksmc&sa=X&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0QtKgLegQIFBAB
+              - generic [ref=e102]: فيديوهات
+          - listitem [ref=e103]:
+            - link "فيديوهات قصيرة" [ref=e104] [cursor=pointer]:
+              - /url: /search?newwindow=1&sca_esv=5bbe9f5d2f922049&udm=39&fbs=ADc_l-Yv6Qy5Jvf1hVNwkz2kTjdLHeWxHD8rULa0NRMhNeXS95gcbDjBrDMaXcxhc3CPgRyw8UaVhYKcSAwODGHqpy2PO5GUrhRGQS4rZZmhrHVa2aShbAL83VkJCQVm3RTtxYXjrD3tXLORo60dT_8YWCyKx3mN_fwUDnnvM6_tn7WRhLL_eGYfNy314ikLFUIJlASYSC3JAgo41vDpP9g5wtyEkLUD9qtU-snzknCWmw7nJ512kcTIdDIa9vOc741nO-26H2rNuZGVuIKf9gJZTZgM75scbA&q=blocksmc&sa=X&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0Qs6gLegQIExAB
+              - generic [ref=e106]: فيديوهات قصيرة
+          - listitem [ref=e107]:
+            - link "أخبار" [ref=e108] [cursor=pointer]:
+              - /url: /search?newwindow=1&sca_esv=5bbe9f5d2f922049&q=blocksmc&tbm=nws&source=lnms&fbs=ADc_l-Yv6Qy5Jvf1hVNwkz2kTjdLHeWxHD8rULa0NRMhNeXS95gcbDjBrDMaXcxhc3CPgRyw8UaVhYKcSAwODGHqpy2PO5GUrhRGQS4rZZmhrHVa2aShbAL83VkJCQVm3RTtxYXjrD3tXLORo60dT_8YWCyKx3mN_fwUDnnvM6_tn7WRhLL_eGYfNy314ikLFUIJlASYSC3JAgo41vDpP9g5wtyEkLUD9qtU-snzknCWmw7nJ512kcTIdDIa9vOc741nO-26H2rNuZGVuIKf9gJZTZgM75scbA&sa=X&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0Q0pQJegQIEhAB
+              - generic [ref=e110]: أخبار
+          - listitem [ref=e111]:
+            - link "الويب" [ref=e112] [cursor=pointer]:
+              - /url: /search?newwindow=1&sca_esv=5bbe9f5d2f922049&udm=web&fbs=ADc_l-Yv6Qy5Jvf1hVNwkz2kTjdLHeWxHD8rULa0NRMhNeXS95gcbDjBrDMaXcxhc3CPgRyw8UaVhYKcSAwODGHqpy2PO5GUrhRGQS4rZZmhrHVa2aShbAL83VkJCQVm3RTtxYXjrD3tXLORo60dT_8YWCyKx3mN_fwUDnnvM6_tn7WRhLL_eGYfNy314ikLFUIJlASYSC3JAgo41vDpP9g5wtyEkLUD9qtU-snzknCWmw7nJ512kcTIdDIa9vOc741nO-26H2rNuZGVuIKf9gJZTZgM75scbA&q=blocksmc&sa=X&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0Qs6gLegQIERAB
+              - generic [ref=e114]: الويب
+          - listitem [ref=e115]:
+            - button "فلاتر إضافية" [ref=e116] [cursor=pointer]:
+              - generic "فلاتر إضافية" [ref=e117]:
+                - generic [ref=e118]:
+                  - generic [ref=e119]: المزيد
+                  - img [ref=e121]
+        - button "الأدوات" [ref=e124] [cursor=pointer]:
+          - generic [ref=e126]:
+            - generic [ref=e127]: الأدوات
+            - img [ref=e129]
+    - heading "نتائج البحث" [level=1] [ref=e131]
+    - generic [ref=e137]:
+      - generic [ref=e138]: Looking for results in English?
+      - link [ref=e139] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=e141]
+      - link "Change to English" [ref=e143] [cursor=pointer]:
+        - /url: /setprefs?sig=0_FX-O35pqfVz-o8jPQiRZV9B-bUw%3D&source=en_ignored_notification&prev=https://www.google.com/search?q%3Dblocksmc%26sca_esv%3D5bbe9f5d2f922049%26source%3Dhp%26ei%3DH6QLauW6AeWE9u8Po9byqQw%26iflsig%3DAFdpzrgAAAAAaguyLxGBD1BgIqFvUcb02HuDBKN1V1kF%26ved%3D0ahUKEwilxqmIgsSUAxVlgv0HHSOrPMUQ4dUDCBk%26uact%3D5%26oq%3Dblocksmc%26gs_lp%3DEgdnd3Mtd2l6IghibG9ja3NtY0gUUABYAHAAeACQAQCYAQCgAQCqAQC4AQPIAQD4AQGYAgCgAgCYAwCSBwCgBwCyBwC4BwDCBwDIBwCACAE%26sclient%3Dgws-wiz%26sei%3DIKQLaoCNKZfp7_UPpP74wAk&hl=en&sa=X&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0QhoQCKAF6BAgMEAQ
+      - link "الاستمرار باللغة العربية" [ref=e144] [cursor=pointer]:
+        - /url: "#"
+      - link "إعدادات اللغة" [ref=e146] [cursor=pointer]:
+        - /url: /preferences?lang=1&hl=ar&sa=X&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0QiIQCKAN6BAgMEAY#languages
+    - main [ref=e148]:
+      - generic [ref=e152]:
+        - generic [ref=e155]:
+          - heading "Web results" [level=2] [ref=e156]
+          - generic [ref=e157]:
+            - generic [ref=e160]:
+              - link "BlocksMC BlocksMC https://blocksmc.com" [ref=e162] [cursor=pointer]:
+                - /url: https://blocksmc.com/
+                - heading "BlocksMC" [level=3] [ref=e163]
+                - generic [ref=e165]:
+                  - img [ref=e169]
+                  - generic [ref=e171]:
+                    - generic [ref=e173]: BlocksMC
+                    - generic [ref=e175]: https://blocksmc.com
+              - generic [ref=e176]:
+                - generic [ref=e177]: ·
+                - link "ترجم هذه الصفحة" [ref=e178] [cursor=pointer]:
+                  - /url: https://blocksmc.com/
+              - button "معلومات حول هذه النتيجة" [ref=e179] [cursor=pointer]:
+                - img [ref=e182]
+            - generic [ref=e184]:
+              - generic [ref=e185]: لا تتوفر معلومات عن هذه الصفحة.
+              - link "التعرف على السبب" [ref=e187] [cursor=pointer]:
+                - /url: https://support.google.com/webmasters/answer/7489871?hl=ar
+        - generic [ref=e191]:
+          - generic [ref=e194]:
+            - link "BlocksMC - Best Minecraft Server minecraft-serverlist.com https://minecraft-serverlist.com › ser..." [ref=e196] [cursor=pointer]:
+              - /url: https://minecraft-serverlist.com/server/3657
+              - heading "BlocksMC - Best Minecraft Server" [level=3] [ref=e197]
+              - generic [ref=e202]:
+                - generic [ref=e204]: minecraft-serverlist.com
+                - generic [ref=e206]:
+                  - text: https://minecraft-serverlist.com
+                  - generic [ref=e207]: › ser...
+            - generic [ref=e208]:
+              - generic [ref=e209]: ·
+              - link "ترجم هذه الصفحة" [ref=e210] [cursor=pointer]:
+                - /url: https://minecraft-serverlist.com/server/3657
+            - button "معلومات حول هذه النتيجة" [ref=e211] [cursor=pointer]:
+              - img [ref=e214]
+          - generic [ref=e217]:
+            - generic [ref=e218]: ٢٧‏/١١‏/٢٠٢٥ —
+            - generic [ref=e219]:
+              - emphasis [ref=e220]: BlocksMC
+              - text: is a Minecraft network offering a wide variety of exciting game modes such as BedWars, EggWars, SkyWars, PvP, RedstonePvP, SkyPvP ...
+        - generic [ref=e224]:
+          - generic [ref=e227]:
+            - link "BlocksMC Minecraft Server IP Minecraft IP List https://www.minecraftiplist.com › Blo..." [ref=e229] [cursor=pointer]:
+              - /url: https://www.minecraftiplist.com/server/BlocksMC-5481
+              - heading "BlocksMC Minecraft Server IP" [level=3] [ref=e230]
+              - generic [ref=e235]:
+                - generic [ref=e237]: Minecraft IP List
+                - generic [ref=e239]:
+                  - text: https://www.minecraftiplist.com
+                  - generic [ref=e240]: › Blo...
+            - generic [ref=e241]:
+              - generic [ref=e242]: ·
+              - link "ترجم هذه الصفحة" [ref=e243] [cursor=pointer]:
+                - /url: https://www.minecraftiplist.com/server/BlocksMC-5481
+            - button "معلومات حول هذه النتيجة" [ref=e244] [cursor=pointer]:
+              - img [ref=e247]
+          - generic [ref=e251]:
+            - emphasis [ref=e252]: BlocksMC
+            - text: is a Minecraft server network with many unique gamemodes and thousands of players! We invite you to join us!
+        - generic [ref=e256]:
+          - generic [ref=e258]:
+            - heading "فيديوهات" [level=2] [ref=e259]
+            - button "معلومات حول هذه النتيجة" [ref=e260] [cursor=pointer]:
+              - img [ref=e263]
+          - generic [ref=e266]:
+            - generic [ref=e272]:
+              - generic [ref=e273]:
+                - link "Minecraft BlocksMC Server IP 2025 YouTube MiniBeans 03‏/02‏/2025" [ref=e275] [cursor=pointer]:
+                  - /url: https://www.youtube.com/watch?v=gv1hOh7e8KY
+                  - heading "Minecraft BlocksMC Server IP 2025 YouTube MiniBeans 03‏/02‏/2025" [level=3] [ref=e276]:
+                    - generic [ref=e279]: Minecraft BlocksMC Server IP 2025
+                    - generic [ref=e281]:
+                      - generic [ref=e282]:
+                        - text: YouTube
+                        - generic [ref=e283]: · MiniBeans
+                      - generic [ref=e284]: 03‏/02‏/2025
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - text: YouTube
+                          - generic: · MiniBeans
+                    - button "معلومات حول هذه النتيجة" [ref=e285] [cursor=pointer]:
+                      - img [ref=e288]
+              - button "‪Minecraft BlocksMC Server IP 2025‬‏ من قِبل ‪MiniBeans‬‏ على ‪YouTube‬‏. التشغيل على Google. 1:21" [ref=e290] [cursor=pointer]:
+                - generic [ref=e291]:
+                  - img [ref=e294]
+                  - generic [ref=e297]:
+                    - generic [ref=e298]: 1:21
+                    - img [ref=e301]
+            - generic [ref=e309]:
+              - generic [ref=e310]:
+                - link "Minecraft BlocksMC Server IP Address 2026 YouTube MiniBeans 07‏/01‏/2026" [ref=e312] [cursor=pointer]:
+                  - /url: https://www.youtube.com/watch?v=_30cyEn8oA4
+                  - heading "Minecraft BlocksMC Server IP Address 2026 YouTube MiniBeans 07‏/01‏/2026" [level=3] [ref=e313]:
+                    - generic [ref=e316]: Minecraft BlocksMC Server IP Address 2026
+                    - generic [ref=e318]:
+                      - generic [ref=e319]:
+                        - text: YouTube
+                        - generic [ref=e320]: · MiniBeans
+                      - generic [ref=e321]: 07‏/01‏/2026
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - text: YouTube
+                          - generic: · MiniBeans
+                    - button "معلومات حول هذه النتيجة" [ref=e322] [cursor=pointer]:
+                      - img [ref=e325]
+              - button "‪Minecraft BlocksMC Server IP Address 2026‬‏ من قِبل ‪MiniBeans‬‏ على ‪YouTube‬‏. التشغيل على Google. 0:44" [ref=e327] [cursor=pointer]:
+                - generic [ref=e328]:
+                  - img [ref=e334]
+                  - generic [ref=e337]:
+                    - generic [ref=e338]: 0:44
+                    - img [ref=e341]
+            - generic [ref=e348]:
+              - generic [ref=e349]:
+                - generic [ref=e350]:
+                  - link "BlocksMC SERVER REVIEW! YouTube Topothetop Tutorials 01‏/11‏/2021" [ref=e352] [cursor=pointer]:
+                    - /url: https://www.youtube.com/watch?v=bmxVickZeI0
+                    - heading "BlocksMC SERVER REVIEW! YouTube Topothetop Tutorials 01‏/11‏/2021" [level=3] [ref=e353]:
+                      - generic [ref=e356]: BlocksMC SERVER REVIEW!
+                      - generic [ref=e358]:
+                        - generic [ref=e359]:
+                          - text: YouTube
+                          - generic [ref=e360]: · Topothetop Tutorials
+                        - generic [ref=e361]: 01‏/11‏/2021
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: YouTube
+                            - generic: · Topothetop Tutorials
+                      - button "معلومات حول هذه النتيجة" [ref=e362] [cursor=pointer]:
+                        - img [ref=e365]
+                - button "‪BlocksMC SERVER REVIEW!‬‏ من قِبل ‪Topothetop Tutorials‬‏ على ‪YouTube‬‏. التشغيل على Google. 12:37" [ref=e367] [cursor=pointer]:
+                  - generic [ref=e368]:
+                    - img [ref=e374]
+                    - generic [ref=e377]:
+                      - generic [ref=e378]: 12:37
+                      - img [ref=e381]
+              - button "هناك 3 مقاطع رئيسية في هذا الفيديو" [ref=e387] [cursor=pointer]:
+                - generic [ref=e396]:
+                  - generic [ref=e399]: هناك 3 مقاطع رئيسية في هذا الفيديو
+                  - img [ref=e401]
+          - link "عرض جميع الفيديوهات" [ref=e405] [cursor=pointer]:
+            - /url: /search?newwindow=1&sca_esv=5bbe9f5d2f922049&udm=7&q=blocksmc&sa=X&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0Q8ccDKAJ6BAgZEAQ
+            - separator [ref=e406]
+            - generic [ref=e407]:
+              - generic [ref=e408]: عرض الكل
+              - img [ref=e410]
+        - generic [ref=e416]:
+          - heading "أسئلة أخرى" [level=2] [ref=e418]
+          - generic [ref=e419]:
+            - button "What is the IP of Block MC?" [ref=e425] [cursor=pointer]:
+              - generic [ref=e427]: What is the IP of Block MC?
+              - img [ref=e430]
+            - button "How many blocks are in MC?" [ref=e439] [cursor=pointer]:
+              - generic [ref=e441]: How many blocks are in MC?
+              - img [ref=e444]
+            - button "Is Minecraft 25565 TCP?" [ref=e453] [cursor=pointer]:
+              - generic [ref=e455]: Is Minecraft 25565 TCP?
+              - img [ref=e458]
+            - button "What is mc central IP?" [ref=e467] [cursor=pointer]:
+              - generic [ref=e469]: What is mc central IP?
+              - img [ref=e472]
+        - generic [ref=e477]:
+          - heading "Web results" [level=2] [ref=e478]
+          - generic [ref=e479]:
+            - generic [ref=e482]:
+              - link "BlocksMC Minecraft Server | IP, Similar ... Minecraft Buzz https://minecraft.buzz › server" [ref=e484] [cursor=pointer]:
+                - /url: https://minecraft.buzz/server/17671
+                - heading "BlocksMC Minecraft Server | IP, Similar ..." [level=3] [ref=e485]
+                - generic [ref=e490]:
+                  - generic [ref=e492]: Minecraft Buzz
+                  - generic [ref=e494]:
+                    - text: https://minecraft.buzz
+                    - generic [ref=e495]: › server
+              - generic [ref=e496]:
+                - generic [ref=e497]: ·
+                - link "ترجم هذه الصفحة" [ref=e498] [cursor=pointer]:
+                  - /url: https://minecraft.buzz/server/17671
+              - button "معلومات حول هذه النتيجة" [ref=e499] [cursor=pointer]:
+                - img [ref=e502]
+            - generic [ref=e506]:
+              - emphasis [ref=e507]: BlocksMC is a Minecraft server
+              - text: that contains many games like BedWars, EggWars, SkyWars, PvP, RedstonePvP, SkyPvP Normal and Classic, Prison, and more. It is one ...
+        - generic [ref=e511]:
+          - generic [ref=e514]:
+            - link "BlocksMC (@blocksmc) • Instagram photos and videos Instagram · blocksmc أكثر من ٣٫٩ ألف متابع" [ref=e516] [cursor=pointer]:
+              - /url: https://www.instagram.com/blocksmc/
+              - heading "BlocksMC (@blocksmc) • Instagram photos and videos" [level=3] [ref=e517]
+              - generic [ref=e522]:
+                - generic [ref=e524]: Instagram · blocksmc
+                - generic [ref=e526]: أكثر من ٣٫٩ ألف متابع
+            - button "معلومات حول هذه النتيجة" [ref=e527] [cursor=pointer]:
+              - img [ref=e530]
+          - generic [ref=e534]:
+            - text: ‎
+            - emphasis [ref=e535]: BlocksMC
+            - text: "الحساب الرسمي لسيرفر. IP : Premium.BlocksMC.COM IP: BlocksMC.COM ‎ للمشاكل توجه إلى التذاكر في موقع الدسكورد · New Games Lobbies #blocksmc # ..."
+        - generic [ref=e539]:
+          - generic [ref=e542]:
+            - link "BlocksCommunity Discord https://discord.com › blocksmc" [ref=e544] [cursor=pointer]:
+              - /url: https://discord.com/invite/blocksmc
+              - heading "BlocksCommunity" [level=3] [ref=e545]
+              - generic [ref=e550]:
+                - generic [ref=e552]: Discord
+                - generic [ref=e554]:
+                  - text: https://discord.com
+                  - generic [ref=e555]: › blocksmc
+            - generic [ref=e556]:
+              - generic [ref=e557]: ·
+              - link "ترجم هذه الصفحة" [ref=e558] [cursor=pointer]:
+                - /url: https://discord.com/invite/blocksmc
+            - button "معلومات حول هذه النتيجة" [ref=e559] [cursor=pointer]:
+              - img [ref=e562]
+          - generic [ref=e566]:
+            - emphasis [ref=e567]: Community for Minecraft players
+            - text: ", and other stuff like games and chatting. | مجتمع مخصص للاعبي ماين كرافت والترفيه. | 116364 members."
+        - generic [ref=e571]:
+          - generic [ref=e574]:
+            - link "BlocksMC | Minecraft Server NameMC https://namemc.com › server › bloc..." [ref=e576] [cursor=pointer]:
+              - /url: https://namemc.com/server/blocksmc.com
+              - heading "BlocksMC | Minecraft Server" [level=3] [ref=e577]
+              - generic [ref=e582]:
+                - generic [ref=e584]: NameMC
+                - generic [ref=e586]:
+                  - text: https://namemc.com
+                  - generic [ref=e587]: › server › bloc...
+            - generic [ref=e588]:
+              - generic [ref=e589]: ·
+              - link "ترجم هذه الصفحة" [ref=e590] [cursor=pointer]:
+                - /url: https://namemc.com/server/blocksmc.com
+            - button "معلومات حول هذه النتيجة" [ref=e591] [cursor=pointer]:
+              - img [ref=e594]
+          - generic [ref=e597]: "Please Note: The only official Discord server for NameMC and BlockMania is discord.gg/NameMC. Other similar-looking Discord servers are scams. We will never ..."
+        - generic [ref=e601]:
+          - generic [ref=e604]:
+            - link "r/BlocksMC Reddit · r/BlocksMC أكثر من ٢٤٠ متابع" [ref=e606] [cursor=pointer]:
+              - /url: https://www.reddit.com/r/BlocksMC/
+              - heading "r/BlocksMC" [level=3] [ref=e607]
+              - generic [ref=e612]:
+                - generic [ref=e614]: Reddit · r/BlocksMC
+                - generic [ref=e616]: أكثر من ٢٤٠ متابع
+            - button "معلومات حول هذه النتيجة" [ref=e617] [cursor=pointer]:
+              - img [ref=e620]
+          - generic [ref=e624]:
+            - emphasis [ref=e625]: A Minecraft Fabric mod
+            - text: that allows you to securely store and manage passwords for different Minecraft servers.
+        - generic [ref=e629]:
+          - generic [ref=e632]:
+            - link "BlocksMC - Top Minecraft Servers topminecraftservers.org https://topminecraftservers.org › ser..." [ref=e634] [cursor=pointer]:
+              - /url: https://topminecraftservers.org/server/13548
+              - heading "BlocksMC - Top Minecraft Servers" [level=3] [ref=e635]
+              - generic [ref=e640]:
+                - generic [ref=e642]: topminecraftservers.org
+                - generic [ref=e644]:
+                  - text: https://topminecraftservers.org
+                  - generic [ref=e645]: › ser...
+            - generic [ref=e646]:
+              - generic [ref=e647]: ·
+              - link "ترجم هذه الصفحة" [ref=e648] [cursor=pointer]:
+                - /url: https://topminecraftservers.org/server/13548
+            - button "معلومات حول هذه النتيجة" [ref=e649] [cursor=pointer]:
+              - img [ref=e652]
+          - generic [ref=e656]:
+            - emphasis [ref=e657]: BlocksMc is a Minecraft server
+            - text: that offers a variety of gamemodes, including PVP, SkyPvP, RedstonePVP, Creative, SurvivalGames, BedWars, SkyWars, EggWars, ...
+      - navigation [ref=e660]:
+        - heading "التنقل في الصفحة" [level=1] [ref=e661]
+        - text: "1"
+        - link "Page 2" [ref=e664] [cursor=pointer]:
+          - /url: /search?q=blocksmc&newwindow=1&sca_esv=5bbe9f5d2f922049&ei=IKQLarGrONuI9u8P_qO2aA&start=10&sa=N&sstk=AU9db-CMJz9o4PQltDcEKW7Ebl5mu7vk0kHmLDD0XPnFbvImUWyczqJm6FH37gkKMLQ3c8PRn1S7d72rjxoJCGUwKts56fq3uK1hRA&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0Q8tMDegQIIxAE
+          - text: "2"
+        - link "Page 3" [ref=e666] [cursor=pointer]:
+          - /url: /search?q=blocksmc&newwindow=1&sca_esv=5bbe9f5d2f922049&ei=IKQLarGrONuI9u8P_qO2aA&start=20&sa=N&sstk=AU9db-CMJz9o4PQltDcEKW7Ebl5mu7vk0kHmLDD0XPnFbvImUWyczqJm6FH37gkKMLQ3c8PRn1S7d72rjxoJCGUwKts56fq3uK1hRA&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0Q8tMDegQIIxAG
+          - text: "3"
+        - link "Page 4" [ref=e668] [cursor=pointer]:
+          - /url: /search?q=blocksmc&newwindow=1&sca_esv=5bbe9f5d2f922049&ei=IKQLarGrONuI9u8P_qO2aA&start=30&sa=N&sstk=AU9db-CMJz9o4PQltDcEKW7Ebl5mu7vk0kHmLDD0XPnFbvImUWyczqJm6FH37gkKMLQ3c8PRn1S7d72rjxoJCGUwKts56fq3uK1hRA&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0Q8tMDegQIIxAI
+          - text: "4"
+        - link "Page 5" [ref=e670] [cursor=pointer]:
+          - /url: /search?q=blocksmc&newwindow=1&sca_esv=5bbe9f5d2f922049&ei=IKQLarGrONuI9u8P_qO2aA&start=40&sa=N&sstk=AU9db-CMJz9o4PQltDcEKW7Ebl5mu7vk0kHmLDD0XPnFbvImUWyczqJm6FH37gkKMLQ3c8PRn1S7d72rjxoJCGUwKts56fq3uK1hRA&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0Q8tMDegQIIxAK
+          - text: "5"
+        - link "Page 6" [ref=e672] [cursor=pointer]:
+          - /url: /search?q=blocksmc&newwindow=1&sca_esv=5bbe9f5d2f922049&ei=IKQLarGrONuI9u8P_qO2aA&start=50&sa=N&sstk=AU9db-CMJz9o4PQltDcEKW7Ebl5mu7vk0kHmLDD0XPnFbvImUWyczqJm6FH37gkKMLQ3c8PRn1S7d72rjxoJCGUwKts56fq3uK1hRA&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0Q8tMDegQIIxAM
+          - text: "6"
+        - link "Page 7" [ref=e674] [cursor=pointer]:
+          - /url: /search?q=blocksmc&newwindow=1&sca_esv=5bbe9f5d2f922049&ei=IKQLarGrONuI9u8P_qO2aA&start=60&sa=N&sstk=AU9db-CMJz9o4PQltDcEKW7Ebl5mu7vk0kHmLDD0XPnFbvImUWyczqJm6FH37gkKMLQ3c8PRn1S7d72rjxoJCGUwKts56fq3uK1hRA&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0Q8tMDegQIIxAO
+          - text: "7"
+        - link "Page 8" [ref=e676] [cursor=pointer]:
+          - /url: /search?q=blocksmc&newwindow=1&sca_esv=5bbe9f5d2f922049&ei=IKQLarGrONuI9u8P_qO2aA&start=70&sa=N&sstk=AU9db-CMJz9o4PQltDcEKW7Ebl5mu7vk0kHmLDD0XPnFbvImUWyczqJm6FH37gkKMLQ3c8PRn1S7d72rjxoJCGUwKts56fq3uK1hRA&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0Q8tMDegQIIxAQ
+          - text: "8"
+        - link "Page 9" [ref=e678] [cursor=pointer]:
+          - /url: /search?q=blocksmc&newwindow=1&sca_esv=5bbe9f5d2f922049&ei=IKQLarGrONuI9u8P_qO2aA&start=80&sa=N&sstk=AU9db-CMJz9o4PQltDcEKW7Ebl5mu7vk0kHmLDD0XPnFbvImUWyczqJm6FH37gkKMLQ3c8PRn1S7d72rjxoJCGUwKts56fq3uK1hRA&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0Q8tMDegQIIxAS
+          - text: "9"
+        - link "Page 10" [ref=e680] [cursor=pointer]:
+          - /url: /search?q=blocksmc&newwindow=1&sca_esv=5bbe9f5d2f922049&ei=IKQLarGrONuI9u8P_qO2aA&start=90&sa=N&sstk=AU9db-CMJz9o4PQltDcEKW7Ebl5mu7vk0kHmLDD0XPnFbvImUWyczqJm6FH37gkKMLQ3c8PRn1S7d72rjxoJCGUwKts56fq3uK1hRA&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0Q8tMDegQIIxAU
+          - text: "10"
+        - heading "التالية" [level=2] [ref=e682]:
+          - link "التالية" [ref=e683] [cursor=pointer]:
+            - /url: /search?q=blocksmc&newwindow=1&sca_esv=5bbe9f5d2f922049&ei=IKQLarGrONuI9u8P_qO2aA&start=10&sa=N&sstk=AU9db-CMJz9o4PQltDcEKW7Ebl5mu7vk0kHmLDD0XPnFbvImUWyczqJm6FH37gkKMLQ3c8PRn1S7d72rjxoJCGUwKts56fq3uK1hRA&ved=2ahUKEwixu52JgsSUAxVbhP0HHf6RDQ0Q8NMDegQIIxAW
+            - generic [ref=e685]: التالية
+      - navigation
+    - contentinfo [ref=e686]:
+      - heading "روابط التذييل" [level=1] [ref=e687]
+      - generic [ref=e691]:
+        - generic [ref=e693]:
+          - text: مصر
+          - generic [ref=e695]:
+            - button "كفر أبو صير، الهايكستب - من عنوان IP" [ref=e697] [cursor=pointer]:
+              - generic [ref=e698]: كفر أبو صير، الهايكستب
+              - generic [ref=e700]:
+                - text: "-"
+                - generic [ref=e701]: من عنوان IP
+            - text: "-"
+            - button "تحديث الموقع الجغرافي" [ref=e703] [cursor=pointer]: تحديث الموقع الجغرافي
+        - generic [ref=e706]:
+          - link "مساعدة" [ref=e707] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=ar&fg=1
+          - link "إرسال ملاحظات" [ref=e708] [cursor=pointer]:
+            - /url: "#"
+          - link "الخصوصية" [ref=e709] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=ar&fg=1
+          - link "البنود" [ref=e710] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=ar&fg=1

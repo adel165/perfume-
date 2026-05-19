@@ -1,0 +1,109 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - heading "YOUR CART (0)" [level=2] [ref=e5]
+      - button [ref=e6]:
+        - img [ref=e7]
+    - generic [ref=e10]:
+      - img [ref=e12]
+      - paragraph [ref=e14]: Your cart is empty
+  - generic [ref=e16]:
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - navigation [ref=e19]:
+          - generic [ref=e20]:
+            - img [ref=e22]
+            - generic [ref=e25]
+          - generic [ref=e28]:
+            - button "Products" [ref=e29]
+            - button "Customize" [ref=e30]
+            - button "Contacts" [ref=e31]
+          - generic [ref=e32]:
+            - button [ref=e33]
+            - button "0" [ref=e36]
+        - generic:
+          - generic:
+            - generic
+            - generic
+        - generic:
+          - generic [ref=e42] [cursor=pointer]:
+            - text: Promotion
+            - text: video
+          - generic:
+            - generic: 90/10
+          - generic:
+            - generic [ref=e43]
+            - button "Add to cart" [ref=e49]: Add to cart
+            - generic [ref=e53]
+      - generic [ref=e62]:
+        - generic [ref=e63]:
+          - generic [ref=e64]:
+            - generic [ref=e65]: PERFORMANCE METRICS
+            - heading "ELITE CONTROL" [level=2] [ref=e67]
+          - generic [ref=e68]:
+            - generic [ref=e69]
+            - generic [ref=e73]
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - generic [ref=e79]: WEIGHT BALANCE
+            - generic [ref=e82]
+          - generic [ref=e85]:
+            - generic [ref=e86]: BOUNCE CONSISTENCY
+            - generic [ref=e89]
+      - generic:
+        - generic:
+          - img
+        - generic [ref=e92]:
+          - generic [ref=e93]:
+            - generic [ref=e94]: AERODYNAMICS
+            - heading "PERFECT FLIGHT" [level=2] [ref=e95]
+          - generic [ref=e96]:
+            - generic [ref=e98]
+            - generic [ref=e104]
+          - paragraph [ref=e110]: Symmetrically balanced weight distribution ensures true flight path and consistent rotation speed, critical for long-range precision.
+      - generic:
+        - generic:
+          - img
+        - generic:
+          - img
+        - generic:
+          - img
+        - img:
+          - generic:
+            - generic: MICRO-TEXTURE
+          - generic:
+            - generic: CHANNEL DEPTH
+          - generic: "AZIMUTH: 45.2°"
+          - generic: "ELEVATION: 12.8°"
+        - generic [ref=e112]:
+          - generic [ref=e113]: 1.2mm
+          - generic [ref=e114]: Pebble Height
+        - generic [ref=e116]:
+          - generic [ref=e117]: High-Tack
+          - generic [ref=e118]: Coating Spec
+      - generic:
+        - generic [ref=e120]:
+          - generic [ref=e121]: LIMITED EDITION
+          - heading "THE CHAMPION" [level=2] [ref=e122]
+        - generic:
+          - generic [ref=e124]:
+            - generic [ref=e125]: RANK 01
+            - heading "Elite Tier" [level=3] [ref=e126]
+            - paragraph [ref=e128]: Constructed for the highest level of competition.
+          - generic [ref=e130]:
+            - generic [ref=e131]: CERTIFIED
+            - heading "Gold Standard" [level=3] [ref=e132]
+            - paragraph [ref=e134]: Meets all regulation weight and size requirements.
+      - generic [ref=e135]:
+        - generic [ref=e136]:
+          - generic [ref=e137]: NEXT LEVEL PERFORMANCE
+          - heading "DEFY GRAVITY ." [level=3] [ref=e138]:
+            - generic [ref=e139]: DEFY
+            - generic [ref=e140]
+          - generic [ref=e142]:
+            - generic [ref=e143]
+            - generic [ref=e149]
+            - generic [ref=e160]: SECURE CHECKOUT
+          - button "Shop Collection" [ref=e161]
+        - paragraph [ref=e163]: © 2024 SLAM DUNK STORE. ENGINEERED FOR GREATNESS.
+    - generic: Ru

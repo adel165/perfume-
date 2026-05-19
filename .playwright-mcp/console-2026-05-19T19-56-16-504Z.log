@@ -1,0 +1,4 @@
+[     648ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[     963ms] [ERROR] Error: <path> attribute d: Expected number, "M 20% 25% L 35% 25% …". @ https://slamdunk-five.vercel.app/assets/index-8ziUTF_H.js:47
+[     963ms] [ERROR] Error: <path> attribute d: Expected number, "M 80% 75% L 65% 75% …". @ https://slamdunk-five.vercel.app/assets/index-8ziUTF_H.js:47
+[     965ms] [ERROR] Error: <path> attribute d: Expected number, "…9.073-4.949-.073zm0 5.838c-3.403…". @ https://slamdunk-five.vercel.app/assets/index-8ziUTF_H.js:47

@@ -1,0 +1,42 @@
+[     113ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/client-BybCKjiZ.js?v=075e7d67:14269
+[     261ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5174/@vite/client:509
+[   98201ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/client-BybCKjiZ.js?v=075e7d67:14269
+[   98397ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5174/@vite/client:509
+[   98763ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/client-BybCKjiZ.js?v=075e7d67:14269
+[   98950ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5174/@vite/client:509
+[   99776ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/client-BybCKjiZ.js?v=075e7d67:14269
+[   99944ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5174/@vite/client:509
+[  110465ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/client-BybCKjiZ.js?v=075e7d67:14269
+[  110632ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5174/@vite/client:509
+[  284668ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/client-BybCKjiZ.js?v=075e7d67:14269
+[  284836ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5174/@vite/client:509
+[  302375ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/client-BybCKjiZ.js?v=075e7d67:14269
+[  302517ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5174/@vite/client:509
+[  322712ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/client-BybCKjiZ.js?v=075e7d67:14269
+[  322841ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5174/@vite/client:509
+[ 1086010ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/client-BybCKjiZ.js?v=075e7d67:14269
+[ 1086298ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5174/@vite/client:509
+[ 1086780ms] Error: Could not load /bottle.glb: Unexpected token '<', "<!doctype "... is not valid JSON
+    at http://localhost:5174/node_modules/.vite/deps/react-three-fiber.esm-DRClPBZS.js?v=075e7d67:1205:52
+    at _onError (http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=075e7d67:16603:17)
+    at Object.onLoad (http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=075e7d67:16620:5)
+    at http://localhost:5174/node_modules/.vite/deps/three.module-DlR1PlJ8.js?v=075e7d67:30973:35
+[ 1086783ms] Error: Could not load /bottle.glb: Unexpected token '<', "<!doctype "... is not valid JSON
+    at http://localhost:5174/node_modules/.vite/deps/react-three-fiber.esm-DRClPBZS.js?v=075e7d67:1205:52
+    at _onError (http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=075e7d67:16603:17)
+    at Object.onLoad (http://localhost:5174/node_modules/.vite/deps/@react-three_drei.js?v=075e7d67:16620:5)
+    at http://localhost:5174/node_modules/.vite/deps/three.module-DlR1PlJ8.js?v=075e7d67:30973:35
+[ 1086687ms] [WARNING] %s
+
+%s
+ An error occurred in the <CanvasImpl> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5174/@vite/client:509
+[ 1087202ms] [LOG] THREE.WebGLRenderer: Context Lost. @ http://localhost:5174/node_modules/.vite/deps/three.module-DlR1PlJ8.js?v=075e7d67:1694
+[ 1428759ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/client-BybCKjiZ.js?v=075e7d67:14269
+[ 1428967ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5174/@vite/client:509
+[ 1672774ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/client-BybCKjiZ.js?v=075e7d67:14269
+[ 1673006ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5174/@vite/client:509
+[ 1804108ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/client-BybCKjiZ.js?v=075e7d67:14269
+[ 1804374ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5174/@vite/client:509
+[ 1849761ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/client-BybCKjiZ.js?v=075e7d67:14269
+[ 1849913ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5174/@vite/client:509
