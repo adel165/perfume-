@@ -254,280 +254,112 @@ export function Sections({ scrollRef }: { scrollRef: React.RefObject<HTMLDivElem
 
       {/* ====== SECTION 1: HERO (L'AMBRE ROUGE) ====== */}
       <section className="section-1 section-hero relative w-full h-screen snap-start snap-always flex items-center justify-center overflow-hidden pointer-events-none">
-        
-        {/* CENTER MONOLITHIC TEXT - Pinned exactly to dead center, z-index -1 to be behind the 3D bottle */}
-        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[120vw] text-center z-0 flex flex-col items-center justify-center">
-          <h1 className="animate-item animate-scale-up delay-100 text-[18vw] md:text-[14vw] lg:text-[14rem] font-bold text-white tracking-tighter uppercase luxury-text-glow leading-[0.75] whitespace-nowrap">
-            L'AMBRE <span className="text-white/40">ROUGE</span>
+        {/* Extreme Colossal Typography */}
+        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[180vw] md:w-[150vw] text-center z-0 flex flex-col items-center justify-center opacity-80 mix-blend-screen">
+          <h1 className="animate-item animate-fade delay-100 text-[28vw] md:text-[22vw] font-cinzel font-normal text-white tracking-tighter uppercase leading-[0.5] whitespace-nowrap ml-[-10vw]">
+            L'AMBRE
+          </h1>
+          <h1 className="animate-item animate-fade delay-300 text-[28vw] md:text-[22vw] font-cinzel font-light text-white/30 tracking-tight uppercase leading-[0.5] whitespace-nowrap ml-[15vw] mt-4">
+            ROUGE
           </h1>
         </div>
-
-        {/* TOP LEFT METADATA */}
-        <div className="absolute top-[18vh] left-6 md:left-14 lg:left-24 text-left hidden md:block z-10 pointer-events-auto">
-           <p className="animate-item animate-slide-left text-white/40 text-[10px] tracking-[0.4em] uppercase mb-1">
-             Maison de Haute Parfumerie
-           </p>
-           <p className="animate-item animate-slide-left delay-100 text-white text-sm font-light italic">
-             Paris, France
+        {/* Microscopic UI Corners */}
+        <div className="absolute top-8 left-8 md:top-12 md:left-12 z-10 pointer-events-auto">
+           <p className="animate-item animate-fade delay-400 text-white/30 text-[8px] tracking-[0.5em] uppercase">
+             [ 01 ]
            </p>
         </div>
-
-        {/* BOTTOM METADATA & CTA */}
-        <div className="absolute bottom-8 md:bottom-12 left-6 right-6 md:left-14 md:right-14 lg:left-24 lg:right-24 flex flex-col md:flex-row items-center justify-between pointer-events-auto z-10 gap-6 md:gap-0">
-           
-           {/* Bottom Left Specs */}
-           <div className="animate-item animate-slide-right delay-200 text-left w-full md:w-1/3 hidden md:block">
-             <p className="text-white/30 text-[9px] tracking-[0.4em] uppercase leading-relaxed font-bold">
-               Size: <span className="text-white">100ML</span> • Official
-             </p>
-             <p className="text-white/30 text-[9px] tracking-[0.4em] uppercase leading-relaxed mt-1">
-               Eau de Parfum Absolue
-             </p>
-           </div>
-           
-           {/* Center CTA (Slam Dunk style) */}
-           <div className="animate-item animate-scale-up delay-300 flex flex-col items-center w-full md:w-1/3">
-             <p className="text-white text-3xl md:text-4xl font-light mb-4 md:hidden">$320</p>
-             <button 
-               onMouseEnter={() => audio.playClick()}
-               onClick={handleAcquire}
-               className="w-full md:w-auto min-w-[200px] px-10 py-5 bg-white text-black text-[12px] tracking-[0.3em] uppercase hover:bg-white/90 hover:scale-105 active:scale-95 transition-all duration-500 font-bold cursor-pointer flex items-center justify-center"
-             >
-               Add to Cart
-             </button>
-           </div>
-
-           {/* Bottom Right Arrow placeholders (Slam Dunk style) */}
-           <div className="animate-item animate-slide-left delay-200 text-right w-full md:w-1/3 hidden md:flex justify-end gap-3">
-             <div className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white hover:text-black transition-colors cursor-pointer" onClick={() => scrollToSection(1)}>
-               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-4 h-4">
-                 <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
-               </svg>
-             </div>
-             <p className="text-white text-3xl font-light ml-6">$320</p>
-           </div>
-
-        </div>
-      </section>
-
-      {/* ====== SECTION 2: ELITE FRAGRANCE (BOTTLE SHIFTS RIGHT) ====== */}
-      <section className="section-2 section-fragrance relative w-full h-screen snap-start snap-always flex items-center px-6 md:px-14 lg:px-24 pointer-events-none">
-        <div className="w-full max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-          {/* Left Column: Premium copy and stats */}
-          <div className="md:col-span-6 lg:col-span-5 text-left space-y-6 pointer-events-auto">
-            <div>
-              <SectionTag delay="delay-100">The Olfactory Alchemy</SectionTag>
-              <SectionTitle delay="delay-200">RED <span className="text-white/40">ALCHEMY</span></SectionTitle>
-            </div>
-
-            <p className="animate-item animate-slide-up delay-300 text-white/50 text-sm leading-relaxed font-light">
-              An uncompromising marriage of forbidden velvet crimson rose, scorched amber resins, and obsidian incense. L'Ambre Rouge is a masterpiece of sensory alchemy, forging an intoxicating encounter between dark animalic heat and sharp golden light. Designed for those who command presence.
-            </p>
-
-            <div className="grid grid-cols-1 gap-4 pt-2">
-              <StatCircle value="94%" label="Damask Rose" sub="Turkish dark rose absolute cold extraction" delay="delay-400" />
-              <StatCircle value="12h" label="Sillage Limit" sub="Velvet crimson infinite performance release" delay="delay-500" />
-              <StatCircle value="24k" label="Liquid Gold" sub="Infused with rare cognac-amber resin absolute" delay="delay-600" />
-            </div>
-          </div>
-
-          {/* Right Column: Empty space on desktop for the 3D bottle */}
-          <div className="hidden md:block md:col-span-6 lg:col-span-7 h-10" />
-        </div>
-      </section>
-
-      {/* ====== SECTION 3: MOLECULAR COMPOSITION (BOTTLE SHIFTS LEFT) ====== */}
-      <section className="section-2 section-composition relative w-full h-screen snap-start snap-always flex items-center px-6 md:px-14 lg:px-24 pointer-events-none">
-        <div className="w-full max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-          {/* Left Column: Empty space on desktop for the 3D bottle */}
-          <div className="hidden md:block md:col-span-6 lg:col-span-7 h-10" />
-
-          {/* Right Column: Molecular analysis and layers */}
-          <div className="md:col-span-6 lg:col-span-5 text-left space-y-6 pointer-events-auto">
-            <div>
-              <SectionTag delay="delay-100">Olfactory Architecture</SectionTag>
-              <SectionTitle delay="delay-200">THE NOBLE <span className="text-white/40">SYMPHONY</span></SectionTitle>
-            </div>
-
-            <p className="animate-item animate-slide-up delay-300 text-white/50 text-sm leading-relaxed font-light">
-              Every note in L'Ambre Rouge is selected to provoke. A shifting, fluid tripartite signature that opens with brilliant golden citrus and saffron, settling into a warm, smoldering velvet crimson trail of natural resins.
-            </p>
-
-            <div className="space-y-4 pt-2">
-              {[
-                { label: 'Top Notes · Prologue', value: 'Saffron & Crimson Berries', sub: 'Brilliant Golden Prologue', pct: '95' },
-                { label: 'Heart Notes · Soul', value: 'Turkish Rose & Black Amber', sub: 'Rich Honeyed Heart Velvet', pct: '92' },
-                { label: 'Base Notes · Anchor', value: 'Madagascar Vanilla & Mahogany Wood', sub: 'Warm Exotic Animalic Resin', pct: '98' },
-              ].map((item, i) => (
-                <GlassCard key={item.label} delay={i === 0 ? 'delay-200' : i === 1 ? 'delay-300' : 'delay-400'}>
-                  <div className="flex items-center justify-between">
-                    <div>
-                      <p className="text-white/60 text-[9px] tracking-[0.2em] uppercase">{item.label}</p>
-                      <p className="text-white text-sm font-light mt-0.5">{item.value}</p>
-                    </div>
-                    <div className="text-right">
-                      <span className="text-white/20 text-xs italic font-extralight">{item.sub}</span>
-                    </div>
-                  </div>
-                  <div className="mt-3 w-full h-[1px] bg-white/[0.04] rounded-full overflow-hidden">
-                    <div className={`h-full bg-white rounded-full progress-bar-fill progress-bar-fill-${item.pct}`} />
-                  </div>
-                </GlassCard>
-              ))}
-            </div>
-
-            <GlassCard delay="delay-500" className="border-l-2 border-l-white/30 bg-white/[0.005]">
-              <p className="text-white/60 text-xs leading-relaxed font-light">
-                <strong className="text-white font-normal">Crimson Fusion Extraction:</strong> By utilizing high-pressure cold extraction, we capture the raw, untamed essence of natural resins, preserving their dramatic complexity for an unparalleled luxury experience.
-              </p>
-            </GlassCard>
-          </div>
-        </div>
-      </section>
-
-      {/* ====== SECTION 4: CRAFTSMANSHIP (BOTTLE IS CENTERED) ====== */}
-      <section className="section-4 relative w-full h-screen snap-start snap-always flex items-center justify-center pointer-events-none overflow-hidden">
-        
-        {/* TOP TITLE - Pinned absolutely to the top center */}
-        <div className="absolute top-[12vh] md:top-[15vh] left-0 w-full text-center px-4 z-10">
-          <SectionTag delay="delay-100">Artisanal Engineering</SectionTag>
-          <SectionTitle delay="delay-200" className="!text-5xl md:!text-7xl lg:!text-[9rem] tracking-tighter mt-2 w-full mx-auto leading-[0.85] uppercase">
-            METICULOUS <span className="text-white/40 block md:inline md:ml-4">GEOMETRY</span>
-          </SectionTitle>
-        </div>
-
-        {/* MOBILE STACK (Visible only on mobile) */}
-        <div className="md:hidden flex flex-col justify-between w-full h-full pt-[35vh] pb-[8vh] px-6 z-10 pointer-events-auto">
-          <div className="space-y-5 text-left">
-            <SpecRow label="Glass Crucible" value="French Baccarat Crystal" sub="3.2mm structural base" delay="delay-250" />
-            <SpecRow label="Solid Geometry" value="Polished Monolith Vessel" sub="Precisely weighted 320g" delay="delay-350" />
-          </div>
-          <div className="space-y-5 text-left">
-            <SpecRow label="Magnetic Closure" value="Anodized Solid Cap" sub="Satisfying tactile snap" delay="delay-250" />
-            <SpecRow label="Hermetic Core" value="IPX7 Vacuum Isolation" sub="Locks volatile absolute oils" delay="delay-350" />
-          </div>
-        </div>
-
-        {/* DESKTOP LEFT COLUMN - Pinned absolutely to the bottom-left */}
-        <div className="hidden md:block absolute bottom-[12vh] left-8 md:left-14 lg:left-24 w-[320px] lg:w-[420px] space-y-8 pointer-events-auto text-left z-10">
-          <SpecRow label="Glass Crucible" value="French Baccarat Crystal" sub="3.2mm heavy-walled structural base" delay="delay-250" />
-          <SpecRow label="Solid Geometry" value="Polished Monolith Vessel" sub="Precisely weighted 320g signature crystal" delay="delay-350" />
-          <SpecRow label="Surface Tolerance" value="0.01μ Mirror Finish" sub="Flawless pristine prism refractions" delay="delay-450" />
-        </div>
-
-        {/* DESKTOP RIGHT COLUMN - Pinned absolutely to the bottom-right */}
-        <div className="hidden md:block absolute bottom-[12vh] right-8 md:right-14 lg:right-24 w-[320px] lg:w-[420px] space-y-8 pointer-events-auto text-right z-10">
-          <SpecRow label="Magnetic Closure" value="Anodized Solid Cap" sub="Magnetic lock with satisfying tactile snap" delay="delay-250" align="right" />
-          <SpecRow label="Hermetic Core" value="IPX7 Vacuum Isolation" sub="Locks volatile absolute oils indefinitely" delay="delay-350" align="right" />
-          <SpecRow label="Limited Rarity" value="Numbered Silver Collar" sub="Each vessel hand-engraved with serial number" delay="delay-450" align="right" />
-        </div>
-      </section>
-
-      {/* ====== SECTION 5: SIGNATURE BOUTIQUE (BOTTLE SHIFTS LEFT) ====== */}
-      <section className="section-2 section-signature relative w-full h-screen snap-start snap-always flex items-center px-6 md:px-14 lg:px-24 pointer-events-none">
-        <div className="w-full max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-          {/* Left Column: Empty space on desktop for the 3D bottle */}
-          <div className="hidden md:block md:col-span-6 lg:col-span-7 h-10" />
-
-          {/* Right Column: Exclusive buy/discover copy */}
-          <div className="md:col-span-6 lg:col-span-5 text-left space-y-6 pointer-events-auto">
-            <div>
-              <SectionTag delay="delay-100">The Ultimate Acquisition</SectionTag>
-              <SectionTitle delay="delay-200">SECURE THE <span className="text-white/40">RESERVE</span></SectionTitle>
-            </div>
-
-            <p className="animate-item animate-slide-up delay-300 text-white/50 text-sm leading-relaxed font-light">
-              Maison de Haute Parfumerie presents the private reserve. Each bottle is individually numbered, hand-engraved, and nested inside a custom lacquer chest lined with rich crimson velvet and solid brass fixtures. A monument of olfactory prestige.
-            </p>
-
-            <div className="grid grid-cols-2 gap-4 pt-2">
-              <GlassCard className="text-center py-5 px-4" delay="delay-400">
-                <Badge delay="delay-100" className="mx-auto block w-fit border-white/20 text-white/80 px-3 text-[8px] py-1">№ 001 - 500</Badge>
-                <p className="text-white text-xs mt-3 font-light">Private Reserve Run</p>
-                <p className="text-white/20 text-[9px] mt-1 uppercase tracking-widest font-extralight">Exclusive Collector Sillage</p>
-              </GlassCard>
-              <GlassCard className="text-center py-5 px-4" delay="delay-500">
-                <Badge delay="delay-100" className="mx-auto block w-fit border-white/20 text-white/80 px-3 text-[8px] py-1">GRAND CRU</Badge>
-                <p className="text-white text-xs mt-3 font-light">Gold Standard</p>
-                <p className="text-white/20 text-[9px] mt-1 uppercase tracking-widest font-extralight">100% Natural Essential Oils</p>
-              </GlassCard>
-            </div>
-
-            <div className="pt-2">
-              <button 
-                onMouseEnter={() => audio.playClick()}
-                onClick={handleAcquire}
-                className="animate-item animate-slide-up delay-600 w-full py-4 bg-white text-black text-[10px] tracking-[0.3em] uppercase rounded-lg border border-transparent hover:bg-transparent hover:text-white hover:border-white transition-all duration-700 font-bold cursor-pointer"
-              >
-                Acquire Signature Reserve
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ====== SECTION 6: FOOTER (BOTTLE FLIES UP) ====== */}
-      <section className="section-3 section-footer relative w-full h-screen snap-start snap-always flex items-center justify-center px-6 pointer-events-none">
-        <div className="text-center w-full max-w-lg mx-auto space-y-8 pointer-events-auto">
-          <div>
-            <SectionTag delay="delay-100">Private Invitation</SectionTag>
-            <h2 className="animate-item animate-slide-up delay-200 text-4xl md:text-5xl font-extralight text-white tracking-wide uppercase leading-tight">
-              THE LEGACY <span className="text-white/40">BEGINS</span>
-            </h2>
-            <p className="animate-item animate-slide-up delay-300 text-white/30 text-xs tracking-wider mt-3 max-w-sm mx-auto leading-relaxed font-light">
-              Enter the inner circle. Join our exclusive roster to receive private notifications on bespoke releases and limited-edition archive sales.
-            </p>
-          </div>
-
-          {/* Luxury Newsletter Input */}
-          <div className="animate-item animate-scale-up delay-400 max-w-md mx-auto flex items-center border border-white/10 rounded-full bg-white/[0.02] p-1.5 focus-within:border-white/40 focus-within:shadow-[0_0_20px_rgba(255,255,255,0.05)] transition-all duration-500">
-            <input 
-              type="email" 
-              placeholder="ENTER YOUR EMAIL ADDRESS" 
-              className="w-full bg-transparent border-none text-white text-[10px] tracking-widest pl-5 outline-none placeholder-white/20 uppercase font-light" 
-            />
-            <button 
-              onMouseEnter={() => audio.playClick()}
-              onClick={() => audio.playSnap()}
-              className="px-6 py-3 bg-white text-black text-[9px] tracking-[0.2em] uppercase rounded-full hover:bg-transparent hover:text-white border border-transparent hover:border-white hover:scale-105 transition-all duration-500 font-bold cursor-pointer shrink-0"
-            >
-              Subscribe
-            </button>
-          </div>
-
-          <div className="space-y-4">
-            <div className="animate-item animate-scale-up delay-500 flex items-center justify-center gap-6">
-              {[
-                { name: 'Instagram', path: 'M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z' },
-                { name: 'Twitter', path: 'M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z' },
-                { name: 'Facebook', path: 'M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z' },
-              ].map((social) => (
-                <button 
-                  key={social.name} 
-                  onMouseEnter={() => audio.playClick()}
-                  onClick={() => audio.playSnap()}
-                  className="text-white/20 hover:text-white transition-all duration-500 cursor-pointer animate-item animate-scale-up" 
-                  title={social.name}
-                >
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4">
-                    <path d={social.path} />
-                  </svg>
-                </button>
-              ))}
-            </div>
-
-            <div className="animate-item animate-slide-up delay-600 flex items-center justify-center gap-2">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-3.5 h-3.5 text-white/35">
-                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z" />
-              </svg>
-              <span className="text-white/25 text-[9px] tracking-[0.25em] uppercase font-light">Secure Checkout · Encrypted Solid Connection</span>
-            </div>
-          </div>
-
-          <p className="absolute bottom-8 left-0 right-0 text-white/[0.04] text-[9px] tracking-[0.25em] text-center animate-item animate-fade delay-700 font-extralight uppercase">
-            © 2026 MAISON DE LUXE · ENGINEERED FOR SENSORY EXCELLENCE
+        <div className="absolute bottom-8 right-8 md:bottom-12 md:right-12 z-10 pointer-events-auto flex items-center gap-4 cursor-pointer" onClick={handleAcquire} onMouseEnter={() => audio.playClick()}>
+          <p className="animate-item animate-fade delay-500 text-white/50 text-[9px] tracking-[0.3em] uppercase hover:text-white transition-colors">
+            Acquire
           </p>
+          <div className="animate-item animate-slide-left delay-600 w-12 h-[1px] bg-white/30"></div>
         </div>
+      </section>
+
+      {/* ====== SECTION 2: ALCHEMY (DOSSIER) ====== */}
+      <section className="section-2 section-fragrance relative w-full h-screen snap-start snap-always flex items-center justify-center px-6 md:px-12 pointer-events-none overflow-hidden">
+        {/* Massive Centered Editorial Text */}
+        <div className="absolute inset-0 flex items-center justify-center z-0 text-center pointer-events-auto">
+          <div className="w-[85vw] max-w-5xl opacity-90 mix-blend-screen">
+             <p className="animate-item animate-fade delay-200 font-cinzel text-3xl md:text-5xl lg:text-7xl font-light leading-[1.1] tracking-tight text-white/80">
+               "An uncompromising marriage of <span className="italic text-white">forbidden velvet crimson rose</span>, scorched amber resins, and obsidian incense."
+             </p>
+          </div>
+        </div>
+        {/* Micro Footnotes (Asymmetric) */}
+        <div className="absolute top-[20vh] left-[5vw] md:left-[10vw] z-10 hidden sm:block">
+           <p className="animate-item animate-fade delay-400 text-white/40 text-[9px] tracking-[0.4em] uppercase mb-1">+ Damask Rose</p>
+           <p className="animate-item animate-fade delay-500 text-white/20 text-[8px] tracking-widest uppercase">Cold Extraction</p>
+        </div>
+        <div className="absolute bottom-[20vh] right-[5vw] md:right-[10vw] z-10 hidden sm:block text-right">
+           <p className="animate-item animate-fade delay-600 text-white/40 text-[9px] tracking-[0.4em] uppercase mb-1">Liquid Gold +</p>
+           <p className="animate-item animate-fade delay-700 text-white/20 text-[8px] tracking-widest uppercase">Cognac-Amber Resin</p>
+        </div>
+      </section>
+
+      {/* ====== SECTION 3: COMPOSITION (VOID) ====== */}
+      <section className="section-3 section-composition relative w-full h-screen snap-start snap-always flex items-center pointer-events-none overflow-hidden">
+        {/* Layered Floating Text Void */}
+        <div className="absolute top-[15vh] right-[5vw] text-right z-0">
+          <p className="animate-item animate-fade delay-100 font-cinzel text-5xl md:text-7xl text-white/10 tracking-widest uppercase">Prologue</p>
+          <p className="animate-item animate-fade delay-200 text-[9px] text-white/30 tracking-[0.5em] mt-2">+ Saffron & Crimson Berries</p>
+        </div>
+        <div className="absolute top-[40vh] left-[5vw] text-left z-10">
+          <p className="animate-item animate-fade delay-300 font-cinzel text-6xl md:text-[9rem] text-white/40 tracking-tighter uppercase italic">Soul</p>
+          <p className="animate-item animate-fade delay-400 text-[9px] text-white/50 tracking-[0.5em] mt-2">+ Turkish Rose & Black Amber</p>
+        </div>
+        <div className="absolute bottom-[10vh] right-[10vw] text-right z-0">
+          <p className="animate-item animate-fade delay-500 font-cinzel text-5xl md:text-7xl text-white/5 tracking-widest uppercase">Anchor</p>
+          <p className="animate-item animate-fade delay-600 text-[9px] text-white/20 tracking-[0.5em] mt-2">+ Vanilla & Mahogany Wood</p>
+        </div>
+      </section>
+
+      {/* ====== SECTION 4: GEOMETRY (ARCHITECTURE) ====== */}
+      <section className="section-4 relative w-full h-screen snap-start snap-always flex items-center justify-center pointer-events-none overflow-hidden">
+        {/* Giant Number Background */}
+        <div className="absolute inset-0 flex items-center justify-center z-0 opacity-[0.03] pointer-events-none">
+           <span className="font-cinzel text-[50vw] leading-none">01</span>
+        </div>
+        {/* Abstract Borders */}
+        <div className="absolute top-1/4 left-0 w-full h-[1px] bg-white/[0.03] hidden md:block"></div>
+        <div className="absolute top-3/4 left-0 w-full h-[1px] bg-white/[0.03] hidden md:block"></div>
+        <div className="absolute top-0 left-1/4 w-[1px] h-full bg-white/[0.03] hidden md:block"></div>
+        <div className="absolute top-0 right-1/4 w-[1px] h-full bg-white/[0.03] hidden md:block"></div>
+        {/* Text Specs */}
+        <div className="absolute top-[20vh] md:top-[30vh] left-8 md:left-[26vw] z-10">
+          <p className="animate-item animate-fade delay-200 text-white/20 text-[8px] tracking-[0.4em] uppercase mb-2">Vessel Architecture</p>
+          <h3 className="animate-item animate-fade delay-300 font-cinzel text-2xl md:text-3xl text-white">Monolith Crystal</h3>
+          <p className="animate-item animate-fade delay-400 text-white/30 text-[9px] mt-2 tracking-widest uppercase">Precisely weighted 320g</p>
+        </div>
+        <div className="absolute bottom-[20vh] md:bottom-[30vh] right-8 md:right-[26vw] text-right z-10">
+          <p className="animate-item animate-fade delay-500 text-white/20 text-[8px] tracking-[0.4em] uppercase mb-2">Hermetic Seal</p>
+          <h3 className="animate-item animate-fade delay-600 font-cinzel text-2xl md:text-3xl text-white italic">IPX7 Isolation</h3>
+          <p className="animate-item animate-fade delay-700 text-white/30 text-[9px] mt-2 tracking-widest uppercase">Magnetic tactile snap</p>
+        </div>
+      </section>
+
+      {/* ====== SECTION 5: THE PAUSE (VOID) ====== */}
+      <section className="section-5 relative w-full h-screen snap-start snap-always flex items-center justify-center pointer-events-none overflow-hidden">
+        <div className="absolute inset-0 flex flex-col items-center justify-center z-10">
+          <p className="animate-item animate-fade delay-300 text-white/20 text-[9px] tracking-[1em] uppercase font-light">The Final Distillation</p>
+        </div>
+      </section>
+
+      {/* ====== SECTION 6: SIGNATURE BOUTIQUE (INVISIBLE UI) ====== */}
+      <section className="section-6 section-signature relative w-full h-screen snap-start snap-always flex items-center justify-center pointer-events-none overflow-hidden">
+        <div className="absolute inset-0 flex flex-col items-center justify-center z-10 pointer-events-auto">
+          <div className="flex flex-col items-center group cursor-pointer" onClick={handleAcquire} onMouseEnter={() => audio.playClick()}>
+             <span className="animate-item animate-fade delay-200 font-cinzel text-3xl md:text-5xl lg:text-6xl text-white tracking-widest mb-6 group-hover:text-white/60 transition-colors duration-700">SECURE THE RESERVE</span>
+             <div className="animate-item animate-fade delay-400 w-full max-w-sm h-[1px] bg-white/10 relative overflow-hidden">
+                <div className="absolute top-0 left-0 h-full bg-white w-0 group-hover:w-full transition-all duration-1000 ease-out"></div>
+             </div>
+             <p className="animate-item animate-fade delay-500 text-white/30 text-[9px] tracking-[0.5em] uppercase mt-6 group-hover:tracking-[0.6em] transition-all duration-700">Limited Allocation: $320</p>
+          </div>
+        </div>
+        <p className="absolute bottom-8 left-0 right-0 text-white/[0.04] text-[8px] tracking-[0.3em] text-center animate-item animate-fade delay-700 font-extralight uppercase">
+          © 2026 MAISON DE LUXE · ENGINEERED FOR SENSORY EXCELLENCE
+        </p>
       </section>
 
       {/* ====== CART DRAWER & OVERLAY (PORTAL-STYLED IN-APP SYSTEM) ====== */}
