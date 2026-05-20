@@ -1,0 +1,238 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Anton', sans-serif;
+  --font-cursive: 'Inter', sans-serif;
+  --color-gold: #ffffff;
+  --color-gold-dark: #888888;
+  --color-gold-light: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  overflow: hidden;
+  background: #050505; /* Deeper obsidian black */
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  cursor: none;
+}
+
+h1, h2, h3, .font-serif {
+  font-family: 'Anton', sans-serif !important;
+  letter-spacing: -0.03em !important;
+  text-transform: uppercase;
+}
+
+.font-cursive {
+  font-family: 'Inter', sans-serif !important;
+  font-style: normal !important;
+  font-weight: 300;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+
+.overflow-y-auto {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.overflow-y-auto::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.in-view {
+  opacity: 1 !important;
+  transform: translate(0, 0) !important;
+}
+
+/* Premium dynamic GSAP-style transitions */
+.animate-item {
+  opacity: 0;
+  filter: blur(12px);
+  transform-style: preserve-3d;
+  transition: opacity 1.2s cubic-bezier(0.19, 1, 0.22, 1), 
+              transform 1.4s cubic-bezier(0.19, 1, 0.22, 1),
+              filter 1.2s cubic-bezier(0.19, 1, 0.22, 1);
+  will-change: transform, opacity, filter;
+}
+
+.animate-slide-up {
+  transform: translateY(80px) rotateX(-20deg) scale(0.95);
+}
+
+.animate-slide-left {
+  transform: translateX(100px) rotateY(20deg) scale(0.95);
+}
+
+.animate-slide-right {
+  transform: translateX(-100px) rotateY(-20deg) scale(0.95);
+}
+
+.animate-scale-up {
+  transform: scale(0.7) translateY(40px) rotateX(-15deg);
+}
+
+.animate-fade {
+  transform: scale(0.95);
+  filter: blur(20px);
+}
+
+/* In-view states */
+.animate-item.in-view {
+  opacity: 1 !important;
+  filter: blur(0px) !important;
+  transform: translate(0, 0) scale(1) rotateX(0deg) rotateY(0deg) !important;
+}
+
+/* Stagger delays */
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+.delay-400 { transition-delay: 400ms; }
+.delay-500 { transition-delay: 500ms; }
+.delay-600 { transition-delay: 600ms; }
+.delay-700 { transition-delay: 700ms; }
+.delay-800 { transition-delay: 800ms; }
+
+/* Progress bar fill transitions when parent card is in-view */
+.progress-bar-fill {
+  width: 0%;
+  transition: width 1.8s cubic-bezier(0.16, 1, 0.3, 1) 0.5s;
+}
+.in-view .progress-bar-fill-92 { width: 92% !important; }
+.in-view .progress-bar-fill-87 { width: 87% !important; }
+.in-view .progress-bar-fill-98 { width: 98% !important; }
+.in-view .progress-bar-fill-95 { width: 95% !important; }
+
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 20px -5px rgba(212, 175, 55, 0.1); }
+  50% { box-shadow: 0 0 35px -5px rgba(212, 175, 55, 0.25); }
+}
+
+@keyframes border-glow {
+  0%, 100% { border-color: rgba(212, 175, 55, 0.08); }
+  50% { border-color: rgba(212, 175, 55, 0.22); }
+}
+
+/* Custom bulletproof grid for artisan craftsmanship */
+.craftsmanship-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .craftsmanship-grid {
+    grid-template-columns: 28% 44% 28% !important;
+  }
+}
+
+/* Premium text outlines and shadows */
+.text-outline {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.08);
+  color: transparent;
+}
+
+.text-outline-gold {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+  color: transparent;
+}
+
+.luxury-text-glow {
+  text-shadow: 0 0 35px rgba(255, 255, 255, 0.08);
+}
+
+/* Custom smooth lagging cursor hover states */
+.cursor-dot {
+  transition: width 0.3s ease, height 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+}
+
+.cursor-ring {
+  transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1), height 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+}
+
+.cursor-hover-state {
+  width: 3.5rem !important;
+  height: 3.5rem !important;
+  border-color: #ffffff !important;
+  background-color: rgba(255, 255, 255, 0.05) !important;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.15) !important;
+}
+
+.dot-hover-state {
+  transform: scale(2.2) !important;
+  background-color: #ffffff !important;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Custom interactive DRAG cursor states */
+.cursor-drag-state {
+  width: 4rem !important;
+  height: 4rem !important;
+  border-color: rgba(255, 255, 255, 0.55) !important; /* Elegant white border for drag */
+  background-color: rgba(255, 255, 255, 0.08) !important; /* Low-opacity white background */
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.15) !important;
+}
+
+.cursor-drag-state .cursor-label {
+  opacity: 1 !important;
+  color: #ffffff !important; /* White text for drag badge */
+}
+
+.dot-drag-state {
+  transform: scale(0) !important;
+  opacity: 0 !important;
+}
+
+/* Drifting background glow animations */
+@keyframes glow-float {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(45px, -65px) scale(1.15); }
+}
+
+@keyframes glow-float-delay {
+  0%, 100% { transform: translate(0, 0) scale(1.1); }
+  50% { transform: translate(-55px, 45px) scale(0.9); }
+}
+
+.animate-glow-float {
+  animation: glow-float 22s ease-in-out infinite;
+}
+
+.animate-glow-float-delay {
+  animation: glow-float-delay 28s ease-in-out infinite;
+}
+
+/* Animated sound bars */
+@keyframes soundbar {
+  0% {
+    height: 15%;
+  }
+  100% {
+    height: 100%;
+  }
+}
+
+
+
