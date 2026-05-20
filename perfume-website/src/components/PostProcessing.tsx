@@ -4,8 +4,8 @@ export function PostProcessing() {
   return (
     <EffectComposer>
       <Bloom
-        intensity={0.45}
-        luminanceThreshold={0.9}
+        intensity={0.3}
+        luminanceThreshold={0.8}
         luminanceSmoothing={0.3}
         mipmapBlur
       />
@@ -18,7 +18,7 @@ export function PostProcessing() {
       <Vignette
         eskil={false}
         offset={0.3}
-        darkness={0.7}
+        darkness={0.8}
       />
     </EffectComposer>
   )

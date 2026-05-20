@@ -57,7 +57,7 @@ export default function App() {
           gl={{
             antialias: true,
             toneMapping: THREE.ACESFilmicToneMapping,
-            toneMappingExposure: 0.5,
+            toneMappingExposure: 0.4,
           }}
         >
           <Scene3D scrollContainerRef={scrollRef} />

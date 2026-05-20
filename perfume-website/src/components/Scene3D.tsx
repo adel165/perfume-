@@ -26,42 +26,34 @@ export function Scene3D({ scrollContainerRef }: Props) {
 
   return (
     <>
-      <Environment preset="city" background={false} />
-      <ambientLight intensity={0.03} color="#FFFFFF" />
+      <Environment preset="apartment" background={false} />
+      <ambientLight intensity={0.05} />
       <directionalLight
         position={[3, 5, 2]}
-        intensity={1.8}
-        color="#FFFFFF"
+        intensity={1.0}
+        color="#fff8f0"
         castShadow
       />
       <pointLight
-        position={[-3.5, 1.5, -2]}
-        intensity={3.0}
-        color="#FFFFFF" /* Pure White Left Accent */
-        distance={12}
+        position={[-3, 1, -2]}
+        intensity={1.5}
+        color="#c9a96e"
+        distance={10}
       />
       <pointLight
-        position={[3.5, 3.5, 2]}
-        intensity={3.5}
-        color="#E2E8F0" /* Silver Right Highlight */
-        distance={12}
-      />
-      <spotLight
-        position={[-5, 5, -5]}
-        intensity={2.5}
-        color="#FFFFFF" /* Pure White Backlight */
-        angle={0.18}
-        penumbra={0.6}
-        distance={15}
+        position={[2, -2, 2]}
+        intensity={0.4}
+        color="#1a3a5c"
+        distance={8}
       />
       <ContactShadows
         position={[0, -1.2, 0]}
-        opacity={0.5}
+        opacity={0.4}
         scale={4}
-        blur={2}
+        blur={2.5}
         far={2.5}
         resolution={256}
-        color="#000000" /* Pure black shadow */
+        color="#000000"
       />
       <group ref={groupRef}>
         <PerfumeBottle scrollContainerRef={scrollContainerRef} />
